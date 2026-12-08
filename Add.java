@@ -11,4 +11,7 @@ class sum{
 	 s=a+b;
 	 	System.out.println(s);		
 	}
-}
+} 
+
+
+this is ok 
