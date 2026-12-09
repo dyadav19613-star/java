@@ -12,6 +12,4 @@ class sum{
 	 	System.out.println(s);		
 	}
 } 
-
-
-this is ok 
+gythyugthuuw4u4uut
