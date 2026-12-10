@@ -12,4 +12,4 @@ class sum{
 	 	System.out.println(s);		
 	}
 } 
-gythyugthuuw4u4uut
+
