@@ -12,4 +12,8 @@ class sum{
 	 	System.out.println(s);		
 	}
 } 
+<<<<<<< HEAD
 
+=======
+ruhuerue
+>>>>>>> fdc52bc (Practice wrong branch commit)
